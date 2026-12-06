@@ -1,0 +1,20 @@
+{
+  "name": "ansimarkup",
+  "package": "ansimarkup",
+  "version": "1.0.0",
+  "title": "مكتبة ansimarkup — مكتبة ansimarkup للغة APL للغة APL",
+  "description": "مكتبة ansimarkup للغة APL. كلمات عربية للغة APL تلف حزمة ansimarkup.",
+  "entry": "ansimarkup_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "ansimarkup"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "ansimarkup"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-ansimarkup"
+}
