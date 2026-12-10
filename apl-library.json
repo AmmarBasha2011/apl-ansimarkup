@@ -3,7 +3,7 @@
  "package": "ansimarkup",
  "version": "1.0.0",
  "title": "مكتبة ansimarkup للغة APL",
- "description": "مكتبة ansimarkup للغة APL. كلمات عربية للغة APL تلف حزمة ansimarkup.",
+ "description": "نص ملوّن في الطرفية بوسوم شبيهة بـ XML بأسماء عربية: الأنماط الموسّعة وتنسيق السجلات.",
  "entry": "ansimarkup_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
